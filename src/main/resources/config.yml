@@ -1,0 +1,196 @@
+# ================================================================
+#           CustomDuels — Main Configuration
+# ================================================================
+
+# Plugin language. Available values: "en" (English) or "ru" (Russian).
+# Run /duel reload after changing this.
+lang: "en"
+
+# ── Economy ───────────────────────────────────────────────────
+economy:
+  # Commission percentage the plugin takes from a wager before paying the winner.
+  # Example: a 100 wager with 10% commission pays the winner 90.
+  commission-percent: 10
+
+# ── Duel settings ──────────────────────────────────────────────
+duel:
+  # Freeze countdown before the fight starts (seconds).
+  freeze-time: 5
+
+  # Time to collect loot after winning in OWN_DROP mode (seconds).
+  loot-timer: 10
+
+  # Maximum party size for team duels.
+  max-party-size: 5
+
+  # How long to wait for a duel request to be answered (seconds). Expires after this.
+  request-timeout: 60
+
+  # Maximum match duration (seconds). 0 = no limit.
+  # If time runs out, the match ends in a draw and wagers are refunded.
+  timeout: 600
+
+# ── Commands allowed during a duel / while spectating ─────────
+# WHITELIST: ONLY commands in this list are allowed.
+# Everything else is automatically blocked for participants and spectators.
+# List commands WITHOUT the leading / and without arguments (name only).
+# See examples of common third-party commands below.
+allowed-commands:
+  - "duel"       # Plugin's own command — required
+  - "duelparty"  # Party commands — required
+  # Uncomment or add your own:
+  # - "ping"
+  # - "tps"
+  # - "playtime"
+  # - "balance"
+  # - "skin"
+
+
+# ── Duel setup GUI ──────────────────────────────────────────────
+gui:
+  title: "<b><color:#00FFAC>⚔ DUEL SETUP</color></b>"
+  rows: 5
+
+  # Filler panes — supports multiple groups with different materials/slots.
+  # Each entry is its own group with any unique name you choose.
+  # material:     any Minecraft Material (glass, wool, concrete, etc.)
+  # display-name: label (MiniMessage supported; ' ' = blank)
+  # slots:        list of slot indices, e.g. [0,1,2,...] (DeluxeMenus style)
+  fillers:
+    border:
+      material: BLACK_STAINED_GLASS_PANE
+      display-name: ' '
+      slots: [0,1,2,3,4,5,6,7,8,36,37,38,39,40,41,42,43,44]
+    sides:
+      material: BLACK_STAINED_GLASS_PANE
+      display-name: ' '
+      slots: [9,18,27,17,26,35]
+    inner:
+      material: GRAY_STAINED_GLASS_PANE
+      display-name: ' '
+      slots: [19,21,23,25,28,30,31,32,34,16]
+
+  # Control buttons.
+  # slot:         button position (must not overlap filler or kit slots)
+  # material:     item material (any Minecraft 1.21 Material)
+  # display-name: label (MiniMessage)
+  # lore:         optional tooltip lines (MiniMessage)
+  # keep-toggle has two states (on/off) with separate material/display-name.
+  #
+  # NOTE: display-name and lore are OPTIONAL here. If you remove them, the
+  # button falls back to the text defined in lang/messages_<lang>.yml under
+  # the "gui.*" keys, which automatically follows the language configured
+  # above. Only set display-name/lore here if you want a custom wording
+  # that overrides the language file for every player regardless of locale.
+  buttons:
+    own-items:
+      slot: 20
+      material: BUNDLE
+    keep-toggle:
+      slot: 22
+      material-on: LIME_WOOL
+      material-off: RED_WOOL
+    arena-selector:
+      slot: 24
+      material: COMPASS
+    random-kit:
+      slot: 10
+      material: NETHER_STAR
+
+    confirm:
+      slot: 29
+      material: LIME_STAINED_GLASS_PANE
+    cancel:
+      slot: 33
+      material: RED_STAINED_GLASS_PANE
+
+# ── Arena protection ─────────────────────────────────────────────
+arena:
+  # Whether to block mobs from entering/spawning inside an arena during a duel.
+  # Disable if your arenas have special mobs that are meant to be present.
+  mob-protection: true
+
+# ── Betting system ───────────────────────────────────────────────
+betting:
+  # Allow SPECTATORS to bet on the outcome of other players' duels.
+  # false — /duel bet is fully disabled.
+  spectator-bets: true
+
+  # Allow duel PARTICIPANTS to wager against each other.
+  # false — the [wager] argument in /duel <player> [wager] is ignored.
+  participant-wagers: true
+
+  # Maximum amount for a single bet.
+  max-bet: 10000
+
+arenas: {}
+
+combat:
+  # Whether to reset NoDamageTicks after a fire-tick (Fire Aspect).
+  # If disabled, a sword hit landing during a fire tick will be weakened.
+  fire-tick-nodamage-reset: true
+
+integrations:
+  # Whether to clear UltraCosmetics (mount, pet, effect) before a duel via /uc clear
+  ultracosmetics: true
+
+# ── Duel logging ──────────────────────────────────────────────────────
+logging:
+  # Enable logging of duel events to the server console.
+  enabled: true
+  # What to log:
+  requests: true   # who challenged whom, kit, wager, arena
+  start: true      # duel start (participants, arena, kit)
+  end: true        # result (winner, loser, rating change)
+  forfeit: true    # disconnect/forfeit during a match
+
+# ══════════════════════════════════════════════════════════════════
+#  Tournament mode
+# ══════════════════════════════════════════════════════════════════
+tournament:
+  enabled: false
+
+  # Schedule: list of days and times (GMT+0)
+  schedule:
+    - day: SATURDAY
+      time: "18:00"
+    - day: SUNDAY
+      time: "15:00"
+
+  # Registration duration (seconds)
+  registration-duration: 300
+
+  # Minimum / maximum participants
+  min-players: 4
+  max-players: 32
+
+  # Delay before the first match after the bracket is published (seconds)
+  wait-before-first-match: 300
+
+  # Delay between matches (seconds)
+  delay-between-matches: 30
+
+  # Server name (shown in the Discord message)
+  server-name: "My Server"
+
+  # ── Discord integration ─────────────────────────────────────────
+  discord:
+    enabled: false
+    # Paste your Discord Webhook URL here:
+    webhook-url: "https://discord.com/api/webhooks/YOUR_ID/YOUR_TOKEN"
+
+  # ── Round rewards ────────────────────────────────────────────────
+  # {player} is replaced with the winner's/loser's name for that round.
+  # Commands run from the console.
+  rewards:
+    round-of-16:
+      - "say {player} was eliminated in the round of 16!"
+    quarter-final:
+      - "say {player} reached the quarter-finals!"
+    semi-final:
+      - "/points give {player} 100"
+    final:
+      - "/give {player} elytra 1"
+    champion:
+      - "/eco give {player} 100000"
+      - "/give {player} totem_of_undying 5"

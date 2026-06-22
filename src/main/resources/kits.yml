@@ -1,0 +1,466 @@
+# ╔══════════════════════════════════════════════════════════════════╗
+# ║                 CustomDuels — kits.yml                           ║
+# ╠══════════════════════════════════════════════════════════════════╣
+# ║  HOW TO CREATE YOUR OWN KIT                                      ║
+# ║                                                                  ║
+# ║  1. Pick a unique ID (letters, digits, hyphens only)             ║
+# ║     Example: my-kit, sword-only, axe-pvp                        ║
+# ║                                                                  ║
+# ║  2. Set gui-slot — the button's position in the kit-select menu ║
+# ║     (0 to 44 for a 5-row GUI, based on config.yml's rows value)  ║
+# ║     Avoid slots used by fillers or control buttons.              ║
+# ║     Recommended kit slots: 10, 11, 12, 13, 14, 15, 16            ║
+# ║                                                                  ║
+# ║  3. display-name — the kit's name. Supports MiniMessage:         ║
+# ║     <red>, <bold>, <gradient:#ff0000:#0000ff>, <rainbow>, etc.   ║
+# ║     Renders fully in the GUI; chat shows plain text (no tags).   ║
+# ║                                                                  ║
+# ║  4. icon — the button's icon (any Minecraft 1.21 Material)      ║
+# ║                                                                  ║
+# ║  5. description — list of tooltip (lore) lines for the button   ║
+# ║                                                                  ║
+# ║  6. Item layout (items):                                         ║
+# ║     Each item is its own entry in the items list.                ║
+# ║     - slot: inventory slot (0-35, 36=boots, 37=leggings,         ║
+# ║             38=chestplate, 39=helmet, 40=off-hand)                ║
+# ║     - material: the item's material                              ║
+# ║     - amount: stack size (default 1)                             ║
+# ║     - name: custom display name (MiniMessage)                    ║
+# ║     - enchantments: list of enchants (format: enchant_id: level) ║
+# ║     - flags: hidden flags (HIDE_ENCHANTS, HIDE_ATTRIBUTES, ...)  ║
+# ║     - unbreakable: true/false                                    ║
+# ║     - fill: true — fills ALL remaining empty inventory slots     ║
+# ║                                                                  ║
+# ║  7. Armor (armor):                                               ║
+# ║     Sections: helmet, chestplate, leggings, boots                ║
+# ║     Same fields as items: material, enchantments, name, unbreakable║
+# ║                                                                  ║
+# ║  MINIMAL KIT EXAMPLE:                                            ║
+# ║  ─────────────────────────────────────────────────────────────── ║
+# ║  my-kit:                                                         ║
+# ║    gui-slot: 15          # button slot in the GUI                ║
+# ║    display-name: "<gold><bold>⚔ My Kit</bold></gold>"           ║
+# ║    icon: GOLDEN_SWORD                                            ║
+# ║    description:                                                  ║
+# ║      - "<gray>A simple sword kit for beginners"                 ║
+# ║    armor:                                                        ║
+# ║      helmet:                                                     ║
+# ║        material: IRON_HELMET                                     ║
+# ║        enchantments:                                             ║
+# ║          protection: 4                                           ║
+# ║      chestplate:                                                 ║
+# ║        material: IRON_CHESTPLATE                                 ║
+# ║        enchantments:                                             ║
+# ║          protection: 4                                           ║
+# ║      leggings:                                                   ║
+# ║        material: IRON_LEGGINGS                                   ║
+# ║        enchantments:                                             ║
+# ║          protection: 4                                           ║
+# ║      boots:                                                      ║
+# ║        material: IRON_BOOTS                                      ║
+# ║        enchantments:                                             ║
+# ║          protection: 4                                           ║
+# ║          feather_falling: 4                                      ║
+# ║    items:                                                        ║
+# ║      - slot: 0                                                   ║
+# ║        material: GOLDEN_SWORD                                    ║
+# ║        enchantments:                                             ║
+# ║          sharpness: 5                                            ║
+# ║  ─────────────────────────────────────────────────────────────── ║
+# ║  After adding a kit, run: /duel reload                           ║
+# ╚══════════════════════════════════════════════════════════════════╝
+
+kits:
+
+  # ── Kit 1: Wind/Mace Jumper ─────────────────────────────────────
+  wind-mace:
+    gui-slot: 11
+    display-name: "<gradient:#60a5fa:#a78bfa><bold>⚡ Wind Jumper</bold></gradient>"
+    icon: MACE
+    description:
+      - "<gray>Mace + Wind Charges"
+      - "<gray>Strike from above for maximum damage"
+      - "<aqua>Includes: Mace, 3 stacks of Wind Charges, 16 Pearls"
+
+    armor:
+      helmet:
+        material: NETHERITE_HELMET
+        unbreakable: true
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      chestplate:
+        material: NETHERITE_CHESTPLATE
+        unbreakable: true
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      leggings:
+        material: NETHERITE_LEGGINGS
+        unbreakable: true
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      boots:
+        material: NETHERITE_BOOTS
+        unbreakable: true
+        enchantments:
+          protection: 4
+          feather_falling: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+
+    items:
+      - slot: 0
+        material: MACE
+        unbreakable: true
+        enchantments:
+          wind_burst: 3
+          breach: 4
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 1
+        material: NETHERITE_SWORD
+        unbreakable: true
+        enchantments:
+          sharpness: 5
+          fire_aspect: 2
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 2
+        material: WIND_CHARGE
+        amount: 64
+      - slot: 3
+        material: WIND_CHARGE
+        amount: 64
+      - slot: 4
+        material: WIND_CHARGE
+        amount: 64
+      - slot: 5
+        material: ENDER_PEARL
+        amount: 16
+      - slot: 6
+        material: SHIELD
+        unbreakable: true
+        flags: [HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 8
+        material: GOLDEN_CARROT
+        amount: 64
+
+  # ── Kit 2: Crystal PvP ──────────────────────────────────────────
+  crystal:
+    gui-slot: 12
+    display-name: "<gradient:#a78bfa:#f472b6><bold>💎 Crystal PvP</bold></gradient>"
+    icon: END_CRYSTAL
+    description:
+      - "<gray>End Crystals + Obsidian"
+      - "<gray>Build platforms, detonate crystals"
+      - "<aqua>Includes: 64 Obsidian, 64 End Crystals, Totems"
+
+    armor:
+      helmet:
+        material: NETHERITE_HELMET
+        unbreakable: true
+        enchantments:
+          blast_protection: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      chestplate:
+        material: NETHERITE_CHESTPLATE
+        unbreakable: true
+        enchantments:
+          protection: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      leggings:
+        material: NETHERITE_LEGGINGS
+        unbreakable: true
+        enchantments:
+          blast_protection: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      boots:
+        material: NETHERITE_BOOTS
+        unbreakable: true
+        enchantments:
+          blast_protection: 4
+          feather_falling: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+
+    offhand:
+      material: TOTEM_OF_UNDYING
+
+    items:
+      - slot: 0
+        material: OBSIDIAN
+        amount: 64
+      - slot: 1
+        material: END_CRYSTAL
+        amount: 64
+      - slot: 2
+        material: NETHERITE_PICKAXE
+        unbreakable: true
+        enchantments:
+          efficiency: 5
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 3
+        material: WIND_CHARGE
+        amount: 64
+      - slot: 4
+        material: TOTEM_OF_UNDYING
+        amount: 4
+      - slot: 5
+        material: ENCHANTED_GOLDEN_APPLE
+        amount: 12
+      - slot: 6
+        material: SPLASH_POTION
+        amount: 3
+        name: "<white>Speed II Potion"
+        potion-type: SWIFTNESS
+        potion-amplifier: 1
+      - slot: 7
+        material: POTION
+        amount: 2
+        name: "<white>Strength II Potion"
+        potion-type: STRENGTH
+        potion-amplifier: 1
+
+  # ── Kit 3: Nethpot Classic ──────────────────────────────────────
+  nethpot:
+    gui-slot: 13
+    display-name: "<gradient:#ef4444:#f97316><bold>☠ Nethpot Classic</bold></gradient>"
+    icon: NETHERITE_SWORD
+    description:
+      - "<gray>Classic: healing potions + sword"
+      - "<gray>Golden apples for sustain"
+      - "<aqua>Includes: sword, axe, stacks of Splash Healing II"
+
+    armor:
+      helmet:
+        material: NETHERITE_HELMET
+        unbreakable: true
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          mending: 1
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      chestplate:
+        material: NETHERITE_CHESTPLATE
+        unbreakable: true
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          mending: 1
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      leggings:
+        material: NETHERITE_LEGGINGS
+        unbreakable: true
+        enchantments:
+          protection: 4
+          unbreaking: 3
+          mending: 1
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      boots:
+        material: NETHERITE_BOOTS
+        unbreakable: true
+        enchantments:
+          protection: 4
+          feather_falling: 4
+          unbreaking: 3
+          mending: 1
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+
+    items:
+      - slot: 0
+        material: NETHERITE_SWORD
+        unbreakable: true
+        enchantments:
+          sharpness: 5
+          fire_aspect: 2
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 1
+        material: NETHERITE_AXE
+        unbreakable: true
+        enchantments:
+          efficiency: 5
+          sharpness: 5
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 2
+        material: POTION
+        amount: 2
+        potion-type: SWIFTNESS
+        potion-amplifier: 1
+      - slot: 3
+        material: GOLDEN_APPLE
+        amount: 4
+      - slot: 4
+        material: SPLASH_POTION
+        fill: true
+        name: "<white>Healing II Potion"
+        potion-type: HEALING
+        potion-amplifier: 1
+
+  # ── Kit 4: TNT Minecart ─────────────────────────────────────────
+  # Explosive playstyle using TNT minecarts. ArenaRollbackManager
+  # automatically restores explosions and rails via ChunkSnapshot.
+  tnt-cart:
+    gui-slot: 14
+    display-name: "<gradient:#f59e0b:#ef4444><bold>💣 TNT Cart</bold></gradient>"
+    icon: TNT_MINECART
+    description:
+      - "<gray>Place rails, launch the minecart"
+      - "<gray>and blast your opponent!"
+
+    armor:
+      helmet:
+        material: IRON_HELMET
+        unbreakable: true
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      chestplate:
+        material: IRON_CHESTPLATE
+        unbreakable: true
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      leggings:
+        material: IRON_LEGGINGS
+        unbreakable: true
+        enchantments:
+          protection: 3
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      boots:
+        material: IRON_BOOTS
+        unbreakable: true
+        enchantments:
+          protection: 3
+          feather_falling: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+
+    items:
+      - slot: 0
+        material: TNT_MINECART
+        amount: 32
+      - slot: 1
+        material: RAIL
+        amount: 32
+      - slot: 2
+        material: ACTIVATOR_RAIL
+        amount: 16
+      - slot: 3
+        material: POWERED_RAIL
+        amount: 8
+      - slot: 4
+        material: REDSTONE_TORCH
+        amount: 8
+      - slot: 5
+        material: FLINT_AND_STEEL
+        unbreakable: true
+        flags: [HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 6
+        material: BOW
+        unbreakable: true
+        enchantments:
+          power: 3
+          punch: 2
+          flame: 1
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 7
+        material: ARROW
+        amount: 32
+      - slot: 8
+        material: IRON_SWORD
+        unbreakable: true
+        enchantments:
+          sharpness: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 9
+        material: GOLDEN_APPLE
+        amount: 8
+      - slot: 10
+        material: SPLASH_POTION
+        amount: 8
+        potion-type: HEALING
+        potion-amplifier: 1
+
+  # ── Kit 5: Archers ───────────────────────────────────────────────
+  archer:
+    gui-slot: 15
+    display-name: "<gradient:#86efac:#22d3ee><bold>🏹 Archers</bold></gradient>"
+    icon: BOW
+    description:
+      - "<gray>Bow + Shield + Wool for cover"
+      - "<gray>Keep your distance, build wool barricades"
+      - "<aqua>Includes: Infinity Bow, wool stacks, potions"
+
+    armor:
+      helmet:
+        material: DIAMOND_HELMET
+        unbreakable: true
+        flags: [HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      chestplate:
+        material: DIAMOND_CHESTPLATE
+        unbreakable: true
+        flags: [HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      leggings:
+        material: DIAMOND_LEGGINGS
+        unbreakable: true
+        flags: [HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      boots:
+        material: DIAMOND_BOOTS
+        unbreakable: true
+        flags: [HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+
+    items:
+      - slot: 0
+        material: BOW
+        unbreakable: true
+        enchantments:
+          infinity: 1
+          punch: 2
+          power: 4
+          unbreaking: 3
+        flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES, HIDE_UNBREAKABLE]
+      - slot: 1
+        material: ARROW
+        amount: 1
+      - slot: 2
+        material: POTION
+        amount: 2
+        potion-type: SWIFTNESS
+        potion-amplifier: 1
+      - slot: 3
+        material: POTION
+        amount: 2
+        potion-type: LEAPING
+        potion-amplifier: 1
+      - slot: 4
+        material: SPLASH_POTION
+        amount: 3
+        potion-type: HEALING
+        potion-amplifier: 1
+      - slot: 5
+        material: ENCHANTED_GOLDEN_APPLE
+        amount: 1
+      - slot: 6
+        material: RED_WOOL
+        amount: 64
+      - slot: 7
+        material: BLUE_WOOL
+        amount: 64
+      - slot: 8
+        material: GREEN_WOOL
+        amount: 64
+      - slot: 15
+        material: YELLOW_WOOL
+        amount: 64
+      - slot: 16
+        material: WHITE_WOOL
+        amount: 64

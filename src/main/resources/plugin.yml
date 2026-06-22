@@ -1,0 +1,65 @@
+name: CustomDuels
+version: '${project.version}'
+main: com.customduels.CustomDuels
+api-version: '1.21'
+description: High-performance duel plugin (1v1 and Party vs Party) for Purpur 1.21.1
+author: YourName
+website: ''
+
+# Hard dependencies — server will refuse to load plugin without these
+depend:
+  - Vault
+
+# Soft dependencies — loaded first if present, plugin still loads without them
+softdepend:
+  - PlaceholderAPI
+
+# ── Commands ───────────────────────────────────────────────────────────────
+commands:
+  duel:
+    description: Main duel command (challenge, accept, reject, admin)
+    usage: /duel [player] [wager] | accept | reject | ignore <player> | admin ...
+    aliases: [d, pvp]
+    permission: customduels.player
+
+  dueltop:
+    description: Show top-10 players by rating
+    usage: /dueltop
+    permission: customduels.player
+
+  duelstat:
+    description: Show your duel statistics
+    usage: /duelstat
+    permission: customduels.player
+  duelme:
+    description: Show your personal rating (alias of /duelstat)
+    usage: /duelme
+    permission: customduels.player
+
+  duelparty:
+    description: Manage your duel party
+    usage: /duelparty <player|accept|deny|leave|disband|info|kick> [player]
+    aliases: [dp]
+    permission: customduels.player
+
+  # ── Permissions ────────────────────────────────────────────────────────────
+
+  tournament:
+    description: Tournament registration and management
+    usage: /tournament <join|leave|status|start|cancel>
+    permission: customduels.player
+
+permissions:
+  customduels.player:
+    description: Default permission for all duel features
+    default: true
+
+  customduels.spectate:
+    description: Allows watching active duels as a spectator (/duel spectate)
+    default: op
+
+  customduels.admin:
+    description: Permission for admin-only commands (arena setup, reload)
+    default: op
+    children:
+      customduels.player: true
