@@ -2,9 +2,11 @@
 
 A full-featured PvP dueling plugin for Purpur/Paper 1.21.x servers. 1v1 and Party vs Party duels, custom kits, Elo-style rating, spectator betting, parties, and a fully automated bracket tournament mode with Discord integration.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: Source-Available](https://img.shields.io/badge/License-Source--Available-red.svg)](LICENSE)
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.x-brightgreen.svg)](#requirements)
 [![Java](https://img.shields.io/badge/Java-21+-orange.svg)](#requirements)
+
+> **This source code is published for transparency and review only.** Using, copying, modifying, or redistributing this software requires a license purchased through BuiltByBit — see [LICENSE](LICENSE) for full terms.
 
 ## Features
 
@@ -28,6 +30,8 @@ A full-featured PvP dueling plugin for Purpur/Paper 1.21.x servers. 1v1 and Part
 
 ## Building from source
 
+This is provided so the code can be compiled and reviewed/audited — building it does not itself grant a usage license (see [LICENSE](LICENSE)).
+
 ```bash
 git clone https://github.com/YOUR_USERNAME/CustomDuels.git
 cd CustomDuels
@@ -38,7 +42,7 @@ The built JAR will be at `target/CustomDuels-X.X.X.jar`.
 
 ## Documentation
 
-Full setup guides, configuration reference, and command list: **[Wiki]([https://github.com/YOUR_USERNAME/CustomDuels/wiki](https://beifong-studio.gitbook.io/beifong-studio-docs))**
+Full setup guides, configuration reference, and command list: [Wiki](https://beifong-studio.gitbook.io/beifong-studio-docs)
 
 - [Installation](https://beifong-studio.gitbook.io/beifong-studio-docs/getting-started/first-installation)
 - [Configuration](https://beifong-studio.gitbook.io/beifong-studio-docs/getting-started/configuration)
@@ -47,8 +51,8 @@ Full setup guides, configuration reference, and command list: **[Wiki]([https://
 
 ## Contributing
 
-Issues and pull requests are welcome. Please open an issue first for any significant change so it can be discussed before you put work into it.
+Bug reports and pull requests are welcome for review. By submitting a contribution, you agree to assign rights to it as described in [LICENSE](LICENSE) — please open an issue first for any significant change so it can be discussed before you put work into it.
 
 ## License
 
-Released under the [MIT License](LICENSE).
+This project is **source-available, not open source** — all rights are reserved. See [LICENSE](LICENSE) for what is and isn't permitted. A commercial usage license is sold separately through BuiltByBit.
