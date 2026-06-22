@@ -1,30 +1,57 @@
-Commercial Software License
+CustomDuels — Source-Available License (All Rights Reserved)
 
-Copyright (c) 2026 BEIFONG Studio - CustomDuels Contributors
-All rights reserved.
+Copyright (c) 2026 Rolan09 / BEIFONG Studio. All rights reserved.
 
-This Software is proprietary and commercial. Usage of this Software is strictly 
-prohibited without a valid, authorized purchase from the copyright holder.
+This repository's source code is made publicly viewable for transparency,
+security review, and educational reference purposes only.
 
-Subject to the terms of this License, any person who has legally purchased a copy 
-of this Software is granted the following rights:
-1. USE: You may use the Software on your own servers or personal infrastructure.
-2. MODIFY: You may modify, alter, or adapt the source code for your own personal 
-   or internal server use.
-3. MERGE: You may integrate or merge the Software (or its modified parts) into 
-   your own private software projects, provided that the resulting software is 
-   not distributed to third parties.
+1. PERMITTED
+   You may:
+   - View, read, and study the source code in this repository.
+   - Reference small excerpts of the code for educational discussion
+     (e.g. in a forum post, tutorial, or Stack Overflow answer), provided
+     you credit the original project and do not reproduce the codebase
+     as a whole.
 
-The following actions are STRICTLY PROHIBITED:
-1. DISTRIBUTE: You may not distribute, share, leak, or make the Software (or its 
-   modified versions) available to any third party, whether for free or otherwise.
-2. SELL: You may not resell, rent, lease, or commercially exploit the Software, 
-   its source code, or any modified versions of it.
+2. NOT PERMITTED
+   Without a separate, explicit written license obtained from the copyright
+   holder (e.g. by purchasing a license through BuiltByBit or a similar
+   authorized marketplace), you may NOT:
+   - Use this software, in source or compiled form, on any server,
+     network, or for any purpose, commercial or non-commercial.
+   - Copy, modify, merge, publish, distribute, sublicense, or sell copies
+     of this software or any derivative work based on it.
+   - Repackage, rebrand, or redistribute this software (or a modified
+     version of it) on any marketplace, repository, or file-sharing
+     platform, free or paid.
+   - Remove or alter any copyright, license, or attribution notice
+     contained in the software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. PURCHASING A LICENSE
+   A commercial usage license for this plugin is available for purchase
+   through BuiltByBit. Purchasing a license grants you the specific usage
+   rights described in that marketplace listing — it does not grant any
+   of the rights to redistribute, resell, or relicense the source code
+   itself unless explicitly stated otherwise in the listing terms.
+
+4. CONTRIBUTIONS
+   If you submit a pull request or other contribution to this repository,
+   you agree to assign all rights to that contribution to the copyright
+   holder, who may incorporate it into the licensed/sold version of the
+   software at their sole discretion.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY
+   CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE
+   SOFTWARE.
+
+6. ENFORCEMENT
+   Any use of this software outside the terms above is unauthorized and
+   may result in takedown requests (e.g. DMCA), marketplace reporting,
+   or other legal action at the copyright holder's discretion.
+
+For licensing inquiries, contact the copyright holder directly or
+purchase a license through the official BuiltByBit listing.
