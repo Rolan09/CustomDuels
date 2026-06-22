@@ -38,7 +38,7 @@ The built JAR will be at `target/CustomDuels-X.X.X.jar`.
 
 ## Documentation
 
-Full setup guides, configuration reference, and command list: **[Wiki]([https://github.com/YOUR_USERNAME/CustomDuels/wiki](https://beifong-studio.gitbook.io/beifong-studio-docs))** *(or link to your GitBook here)*
+Full setup guides, configuration reference, and command list: **[Wiki]([https://github.com/YOUR_USERNAME/CustomDuels/wiki](https://beifong-studio.gitbook.io/beifong-studio-docs))**
 
 - [Installation]([docs/01-getting-started/installation.md](https://beifong-studio.gitbook.io/beifong-studio-docs/getting-started/first-installation))
 - [Configuration]([docs/01-getting-started/configuration.md](https://beifong-studio.gitbook.io/beifong-studio-docs/getting-started/configuration))
