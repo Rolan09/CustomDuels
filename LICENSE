@@ -1,16 +1,25 @@
-MIT License
+Commercial Software License
 
-Copyright (c) 2026 CustomDuels Contributors
+Copyright (c) 2026 BEIFONG Studio - CustomDuels Contributors
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This Software is proprietary and commercial. Usage of this Software is strictly 
+prohibited without a valid, authorized purchase from the copyright holder.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Subject to the terms of this License, any person who has legally purchased a copy 
+of this Software is granted the following rights:
+1. USE: You may use the Software on your own servers or personal infrastructure.
+2. MODIFY: You may modify, alter, or adapt the source code for your own personal 
+   or internal server use.
+3. MERGE: You may integrate or merge the Software (or its modified parts) into 
+   your own private software projects, provided that the resulting software is 
+   not distributed to third parties.
+
+The following actions are STRICTLY PROHIBITED:
+1. DISTRIBUTE: You may not distribute, share, leak, or make the Software (or its 
+   modified versions) available to any third party, whether for free or otherwise.
+2. SELL: You may not resell, rent, lease, or commercially exploit the Software, 
+   its source code, or any modified versions of it.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
