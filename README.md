@@ -40,10 +40,10 @@ The built JAR will be at `target/CustomDuels-X.X.X.jar`.
 
 Full setup guides, configuration reference, and command list: **[Wiki]([https://github.com/YOUR_USERNAME/CustomDuels/wiki](https://beifong-studio.gitbook.io/beifong-studio-docs))**
 
-- [Installation]([docs/01-getting-started/installation.md](https://beifong-studio.gitbook.io/beifong-studio-docs/getting-started/first-installation))
-- [Configuration]([docs/01-getting-started/configuration.md](https://beifong-studio.gitbook.io/beifong-studio-docs/getting-started/configuration))
-- [Commands]([docs/05-reference/commands.md](https://app.gitbook.com/o/pwF4WJflPlfkIhNNV08V/s/TQHDNHXVdtWw0xNX5jqz/commands))
-- [FAQ & Troubleshooting]([docs/05-reference/faq-troubleshooting.md](https://app.gitbook.com/o/pwF4WJflPlfkIhNNV08V/s/TQHDNHXVdtWw0xNX5jqz/faq-troubleshooting))
+- [Installation](https://beifong-studio.gitbook.io/beifong-studio-docs/getting-started/first-installation)
+- [Configuration](https://beifong-studio.gitbook.io/beifong-studio-docs/getting-started/configuration)
+- [Commands](https://app.gitbook.com/o/pwF4WJflPlfkIhNNV08V/s/TQHDNHXVdtWw0xNX5jqz/commands)
+- [FAQ & Troubleshooting](https://app.gitbook.com/o/pwF4WJflPlfkIhNNV08V/s/TQHDNHXVdtWw0xNX5jqz/faq-troubleshooting)
 
 ## Contributing
 
